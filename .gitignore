@@ -1,0 +1,11 @@
+.venv/
+.airflow/
+warehouse/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env*
+*.log
+artifacts/
+spark-warehouse/
